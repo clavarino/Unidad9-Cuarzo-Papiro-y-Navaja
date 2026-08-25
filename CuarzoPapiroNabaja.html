@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra, Papel o Tijera</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="juego">
+        <h1>🏆 Piedra, Papel o Tijera</h1>
+        <h2>Mejor de 3</h2>
+
+        <div class="marcador">
+            <div>
+                <span>Jugador</span>
+                <strong id="victoriasUsuario">0</strong>
+            </div>
+
+            <div class="separador">-</div>
+
+            <div>
+                <span>Máquina</span>
+                <strong id="victoriasMaquina">0</strong>
+            </div>
+        </div>
+
+        <p id="mensaje">Elegí una opción para comenzar</p>
+
+        <div class="botones">
+            <button onclick="jugar('piedra')">🪨 Piedra</button>
+            <button onclick="jugar('papel')">📄 Papel</button>
+            <button onclick="jugar('tijera')">✂️ Tijera</button>
+        </div>
+
+        <div class="resultado">
+            <p id="jugadaUsuario">Tu jugada: -</p>
+            <p id="jugadaMaquina">Jugada de la máquina: -</p>
+        </div>
+
+        <button id="reiniciar" onclick="reiniciarJuego()">🔄 Reiniciar torneo</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
